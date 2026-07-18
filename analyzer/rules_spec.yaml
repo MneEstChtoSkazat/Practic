@@ -1,0 +1,71 @@
+rules:
+  - name: missing_docstring
+    id: R001
+    description: "Проверяет наличие docstring у публичных функций и классов."
+    category: maintainability
+    references:
+      - "ISO 25010 Maintainability (документированность)"
+    severity: warning
+    parameters: {}
+
+  - name: function_length
+    id: R002
+    description: "Функции не должны быть длиннее указанного количества строк."
+    category: maintainability
+    references:
+      - "ISO 25010 Maintainability (модифицируемость)"
+    severity: warning
+    parameters:
+      max_lines:
+        type: integer
+        default: 50
+        description: "Максимально допустимое количество строк в функции."
+
+  - name: cyclomatic_complexity
+    id: R003
+    description: "Цикломатическая сложность по МакКейбу не должна превышать порог."
+    category: maintainability
+    references:
+      - "ISO 25010 Maintainability (тестируемость)"
+    severity: warning
+    parameters:
+      max_complexity:
+        type: integer
+        default: 10
+        description: "Максимальное значение цикломатической сложности."
+
+  - name: unused_imports
+    id: R004
+    description: "Обнаруживает импорты, которые нигде не используются."
+    category: security
+    references:
+      - "CWE-561: Dead Code"
+    severity: warning
+    parameters: {}
+
+  - name: exception_handling
+    id: R005
+    description: "Требует, чтобы вызовы open(), requests.get и т.п. были внутри try."
+    category: security
+    references:
+      - "CWE-248: Uncaught Exception"
+    severity: warning
+    parameters: {}
+
+  - name: assert_usage
+    id: R006
+    description: "Предупреждает, что assert не должен использоваться в production-коде."
+    category: security
+    references:
+      - "CWE-617: Reachable Assertion"
+    severity: warning
+    parameters: {}
+
+  - name: dangerous_eval
+    id: R007
+    description: "Запрещает использование eval() и exec() из соображений безопасности."
+    category: security
+    references:
+      - "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code"
+    severity: error
+    parameters: {}

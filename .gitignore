@@ -1,0 +1,42 @@
+# База данных SQLite (результаты анализа)
+analysis.db
+
+# JSON-отчёт
+report.json
+
+# Результаты профилирования
+profile_results.txt
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Пакеты
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.egg
+
+# Кэш pytest
+.pytest_cache/
+
+# IDE (PyCharm)
+.idea/
+*.iml
+
+# Временные файлы
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Виртуальное окружение
+venv/
+.venv/
+env/

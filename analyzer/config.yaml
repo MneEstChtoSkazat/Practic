@@ -1,0 +1,26 @@
+database: "sqlite:///analysis.db"
+
+rules:
+  missing_docstring:
+    enabled: true
+    standard: "ISO 25010 Maintainability (документированность)"
+  function_length:
+    enabled: true
+    max_lines: 50
+    standard: "ISO 25010 Maintainability (модифицируемость)"
+  cyclomatic_complexity:
+    enabled: true
+    max_complexity: 10
+    standard: "ISO 25010 Maintainability (тестируемость)"
+  unused_imports:
+    enabled: true
+    standard: "CWE-561: Dead Code"
+  exception_handling:
+    enabled: true
+    standard: "CWE-248: Uncaught Exception"
+  assert_usage:
+    enabled: true
+    standard: "CWE-617: Reachable Assertion"
+  dangerous_eval:
+    enabled: true
+    standard: "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code"

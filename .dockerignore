@@ -1,0 +1,43 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.egg
+
+# Тесты и кеш
+.pytest_cache/
+
+# IDE
+.idea/
+*.iml
+
+# Временные файлы
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Результаты работы (не нужны в образе)
+analysis.db
+report.json
+profile_results.txt
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
